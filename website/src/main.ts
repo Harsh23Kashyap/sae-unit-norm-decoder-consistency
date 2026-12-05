@@ -38,6 +38,7 @@ function render(data: Data): void {
   <section class="first">
     <div class="lead">
       <h1>Does decoder norm growth explain why Standard SAEs match the true features less consistently?</h1>
+      <p class="to-bench"><a href="#bench">Open the case bench</a></p>
       <section class="result" aria-labelledby="paper-h">
         <h2 id="paper-h">What the paper reported, synthetic data in Figure ${v("C13", 5)}</h2>
         <p>Song, Muhamed and colleagues trained ${v("C2", 2)} copies each of a TopK and a Standard sparse autoencoder (SAE) on the same synthetic data and scored how well each recovered the true dictionary (GT-MCC). They report a final GT-MCC of <span class="pair">${v("C13", 3)}</span> for TopK against <span class="pair">${v("C13", 4)}</span> for Standard, which peaks at <span class="pair">${v("C15", 3)}</span> during training and then declines.</p>
@@ -48,10 +49,9 @@ function render(data: Data): void {
         <p class="headline"><span class="num">${v("C1", 0)}</span><span class="label">mean change in final GT-MCC, unit-norm minus control</span></p>
         <p>${v("C1", 2)}% interval <span class="pair">${v("C1", 3)}</span> to <span class="pair">${v("C1", 4)}</span>; ${v("C2", 0)} of ${v("C2", 1)} draws went up. Under the rule sealed before the run, that is a tie, and the <span class="pair">${v("C3", 1)}</span> target was missed.</p>
         <p>Control result: the released Standard SAE ended at a mean final GT-MCC of <span class="pair">${v("C5", 0)}</span>, against <span class="pair">${v("C5", 1)}</span> with unit-norm columns. The drop from peak to final GT-MCC was about the same: <span class="pair">${v("C7", 0)}</span> in the control and <span class="pair">${v("C7", 1)}</span> with unit-norm columns.</p>
-        <p class="to-bench"><a href="#bench">Inspect the ${v("C1", 1)} draws</a></p>
       </section>
     </div>
-    <section id="bench" class="bench" aria-labelledby="bench-h">
+    <section id="bench" class="bench" aria-labelledby="bench-h" tabindex="-1">
       <h2 id="bench-h">Case bench: the extension, one data draw at a time</h2>
       <p class="setting">Standard SAE at ${v("C13", 0)} samples, dimensions ${v("C17", 1)} and ${v("C17", 2)}. Each trace is GT-MCC averaged over ${v("C2", 2)} training seeds.</p>
       <fieldset class="draws">

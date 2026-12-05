@@ -73,6 +73,7 @@ button:active { transform: scale(0.98); }
   .first { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 3rem; align-items: start; padding-top: 4rem; }
   #status { left: 2rem; right: 2rem; }
 }
+.to-bench a { display: inline-flex; align-items: center; min-height: 44px; padding: 0.5rem 1rem; border: 1px solid var(--ink-3); border-radius: 8px; font-family: var(--head); text-decoration: none; }
 .result { padding: 1.5rem 0; border-top: 1px solid var(--hair); }
 .result h2 { margin-bottom: 0.75rem; }
 .headline { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.25rem 0.75rem; margin: 0 0 0.75rem; }

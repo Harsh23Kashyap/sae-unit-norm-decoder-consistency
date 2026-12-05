@@ -2,6 +2,7 @@
   <section class="first">
     <div class="lead">
       <h1>Does decoder norm growth explain why Standard SAEs match the true features less consistently?</h1>
+      <p class="to-bench"><a href="#bench">Open the case bench</a></p>
       <section class="result" aria-labelledby="paper-h">
         <h2 id="paper-h">What the paper reported, synthetic data in Figure ${e("C13",5)}</h2>
         <p>Song, Muhamed and colleagues trained ${e("C2",2)} copies each of a TopK and a Standard sparse autoencoder (SAE) on the same synthetic data and scored how well each recovered the true dictionary (GT-MCC). They report a final GT-MCC of <span class="pair">${e("C13",3)}</span> for TopK against <span class="pair">${e("C13",4)}</span> for Standard, which peaks at <span class="pair">${e("C15",3)}</span> during training and then declines.</p>
@@ -12,10 +13,9 @@
         <p class="headline"><span class="num">${e("C1",0)}</span><span class="label">mean change in final GT-MCC, unit-norm minus control</span></p>
         <p>${e("C1",2)}% interval <span class="pair">${e("C1",3)}</span> to <span class="pair">${e("C1",4)}</span>; ${e("C2",0)} of ${e("C2",1)} draws went up. Under the rule sealed before the run, that is a tie, and the <span class="pair">${e("C3",1)}</span> target was missed.</p>
         <p>Control result: the released Standard SAE ended at a mean final GT-MCC of <span class="pair">${e("C5",0)}</span>, against <span class="pair">${e("C5",1)}</span> with unit-norm columns. The drop from peak to final GT-MCC was about the same: <span class="pair">${e("C7",0)}</span> in the control and <span class="pair">${e("C7",1)}</span> with unit-norm columns.</p>
-        <p class="to-bench"><a href="#bench">Inspect the ${e("C1",1)} draws</a></p>
       </section>
     </div>
-    <section id="bench" class="bench" aria-labelledby="bench-h">
+    <section id="bench" class="bench" aria-labelledby="bench-h" tabindex="-1">
       <h2 id="bench-h">Case bench: the extension, one data draw at a time</h2>
       <p class="setting">Standard SAE at ${e("C13",0)} samples, dimensions ${e("C17",1)} and ${e("C17",2)}. Each trace is GT-MCC averaged over ${e("C2",2)} training seeds.</p>
       <fieldset class="draws">
