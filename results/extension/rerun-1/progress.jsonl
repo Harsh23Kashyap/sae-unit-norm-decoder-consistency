@@ -1,0 +1,12 @@
+{"data_seed": 1002, "arm": "standard", "returncode": 0, "timed_out": false, "seconds": 125.85}
+{"data_seed": 1001, "arm": "standard", "returncode": 0, "timed_out": false, "seconds": 125.908}
+{"data_seed": 1001, "arm": "standard_unit_norm", "returncode": 0, "timed_out": false, "seconds": 127.218}
+{"data_seed": 1003, "arm": "standard", "returncode": 0, "timed_out": false, "seconds": 145.8}
+{"data_seed": 1002, "arm": "standard_unit_norm", "returncode": 0, "timed_out": false, "seconds": 147.301}
+{"data_seed": 1003, "arm": "standard_unit_norm", "returncode": 0, "timed_out": false, "seconds": 147.915}
+{"data_seed": 1004, "arm": "standard", "returncode": 0, "timed_out": false, "seconds": 130.078}
+{"data_seed": 1004, "arm": "standard_unit_norm", "returncode": 0, "timed_out": false, "seconds": 130.565}
+{"data_seed": 1005, "arm": "standard", "returncode": 0, "timed_out": false, "seconds": 129.345}
+{"data_seed": 1006, "arm": "standard", "returncode": 0, "timed_out": false, "seconds": 136.021}
+{"data_seed": 1005, "arm": "standard_unit_norm", "returncode": 0, "timed_out": false, "seconds": 138.319}
+{"data_seed": 1006, "arm": "standard_unit_norm", "returncode": 0, "timed_out": false, "seconds": 140.25}

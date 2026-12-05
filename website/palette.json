@@ -1,0 +1,30 @@
+{
+ "pairs": [
+  {"name": "light primary text on page", "fg": "#1d1f22", "bg": "#f4f4f2", "kind": "text"},
+  {"name": "light primary text on panel", "fg": "#1d1f22", "bg": "#ffffff", "kind": "text"},
+  {"name": "light secondary text on page", "fg": "#474c53", "bg": "#f4f4f2", "kind": "text"},
+  {"name": "light secondary text on panel", "fg": "#474c53", "bg": "#ffffff", "kind": "text"},
+  {"name": "light muted text on page", "fg": "#5c6168", "bg": "#f4f4f2", "kind": "text"},
+  {"name": "light muted text on panel", "fg": "#5c6168", "bg": "#ffffff", "kind": "text"},
+  {"name": "light accent text on panel", "fg": "#b02a13", "bg": "#ffffff", "kind": "text"},
+  {"name": "light accent text on page", "fg": "#b02a13", "bg": "#f4f4f2", "kind": "text"},
+  {"name": "light button text on primary button", "fg": "#ffffff", "bg": "#1d1f22", "kind": "text"},
+  {"name": "light control trace on panel", "fg": "#474c53", "bg": "#ffffff", "kind": "ui"},
+  {"name": "light unit-norm trace on panel", "fg": "#ff5338", "bg": "#ffffff", "kind": "ui"},
+  {"name": "light focus ring on page", "fg": "#1d1f22", "bg": "#f4f4f2", "kind": "ui"},
+  {"name": "light control border on panel", "fg": "#5c6168", "bg": "#ffffff", "kind": "ui"},
+  {"name": "dark primary text on page", "fg": "#ecebe7", "bg": "#161819", "kind": "text"},
+  {"name": "dark primary text on panel", "fg": "#ecebe7", "bg": "#1f2224", "kind": "text"},
+  {"name": "dark secondary text on page", "fg": "#b8bcc2", "bg": "#161819", "kind": "text"},
+  {"name": "dark secondary text on panel", "fg": "#b8bcc2", "bg": "#1f2224", "kind": "text"},
+  {"name": "dark muted text on page", "fg": "#9ca1a8", "bg": "#161819", "kind": "text"},
+  {"name": "dark muted text on panel", "fg": "#9ca1a8", "bg": "#1f2224", "kind": "text"},
+  {"name": "dark accent text on panel", "fg": "#ff7a63", "bg": "#1f2224", "kind": "text"},
+  {"name": "dark accent text on page", "fg": "#ff7a63", "bg": "#161819", "kind": "text"},
+  {"name": "dark button text on primary button", "fg": "#161819", "bg": "#ecebe7", "kind": "text"},
+  {"name": "dark control trace on panel", "fg": "#b8bcc2", "bg": "#1f2224", "kind": "ui"},
+  {"name": "dark unit-norm trace on panel", "fg": "#ff5338", "bg": "#1f2224", "kind": "ui"},
+  {"name": "dark focus ring on page", "fg": "#ecebe7", "bg": "#161819", "kind": "ui"},
+  {"name": "dark control border on panel", "fg": "#9ca1a8", "bg": "#1f2224", "kind": "ui"}
+ ]
+}

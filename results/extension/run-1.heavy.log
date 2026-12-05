@@ -1,0 +1,4 @@
+started 2026-12-01T17:16:27Z
+{"n_data_draws": 6, "differences": [0.012127745507243937, -0.007903404437787365, -0.0005511302400587059, -0.005567694770944653, -0.01204946083989833, -0.040896027027102155], "mean_difference": -0.009139995301424545, "ci95": [-0.02766059549871492, 0.009380604895865828], "positive": 1, "negative": 5, "verdict": "tie", "mechanism": {"control_norm_final_minus_peak": 3.88738901813825, "decline_control_minus_treated": 0.001206967716357088, "consistent": false}}
+exit_code 0
+finished 2026-12-01T17:26:45Z

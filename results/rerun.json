@@ -1,0 +1,41 @@
+{
+ "label": "clean rerun",
+ "environment": "the locked uv environment from stage 5 (environment/.venv, Python 3.11.15, torch 2.6.0, from environment/uv.lock), not rebuilt; env -i with only HOME, PATH and LANG plus PYTHONDONTWRITEBYTECODE=1, PYTHONPYCACHEPREFIX and XDG_CACHE_HOME pointed at paths that did not exist, so no bytecode cache was read or written and no user cache was used",
+ "commands": [
+  "cd ../../toolkit && env -i HOME=\"$HOME\" PATH=/opt/homebrew/bin:/usr/bin:/bin LANG=en_US.UTF-8 PYTHONDONTWRITEBYTECODE=1 PYTHONPYCACHEPREFIX=../projects/study-083/results/extension/rerun-1.no-pycache XDG_CACHE_HOME=../projects/study-083/results/extension/rerun-1.no-cache python3 -m prt heavy -- ../projects/study-083/environment/.venv/bin/python ../projects/study-083/scripts/run_extension.py --out-dir ../projects/study-083/results/extension/rerun-1",
+  "python3 validate/compare_rerun.py"
+ ],
+ "cwd": "package folder",
+ "started": "2026-12-01T17:31:34Z",
+ "finished": "2026-12-01T17:42:38Z",
+ "methods_rerun": "both arms (standard_unit_norm and the control, standard) on all 6 cohort draws, 12 cells, 5 training seeds each",
+ "compared": [
+  "cells.<draw>-<arm>.final_gt_mcc for 12 cells (summary.json)",
+  "decision.verdict"
+ ],
+ "excluded_fields": [
+  "seconds in cell JSON files, receipts and progress JSONL (timings)",
+  "receipt cmd and stdout (output paths name the run directory)"
+ ],
+ "tolerances": {
+  "cells.*.final_gt_mcc": 1e-06,
+  "decision.verdict": "exact"
+ },
+ "matched": true,
+ "differences": [],
+ "verdicts": {
+  "first": "tie",
+  "rerun": "tie"
+ },
+ "max_abs_difference": {
+  "final_gt_mcc_per_cell": 0.0,
+  "summary_json_all_numeric": 0.0,
+  "cell_json_all_numeric_including_history_and_final_dictionaries": 0.0
+ },
+ "non_numeric_mismatches": [],
+ "rerun_receipts_ok": "12 of 12",
+ "expected_stop": "the runner stopped with FileExistsError on results/extension-run.json after writing summary.json",
+ "first_run_record_unchanged": true,
+ "cache_paths_never_created": true,
+ "wrapper_log": "results/extension/rerun-1.heavy.log"
+}

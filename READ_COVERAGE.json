@@ -1,0 +1,57 @@
+{
+  "paper": {
+    "title": "Mechanistic Interpretability Should Prioritize Feature Consistency in Sparse Autoencoders",
+    "version": "ACL 2026 long paper, DOI 10.18653/v1/2026.acl-long.99 (earlier version arXiv 2505.20254 v1)",
+    "url": "https://aclanthology.org/2026.acl-long.99.pdf",
+    "pdf_sha256": "c59c4b8a40f195a8874e8b6927fe44f77f9246d85b2021dc2fbb6fc688536bee"
+  },
+  "depth": "express",
+  "sections_read": [
+    "Abstract",
+    "1 Introduction",
+    "2 Background and Related Work",
+    "3 Feature Consistency as an Evaluation Axis for SAEs",
+    "4.1 Theoretical Foundations for Feature Consistency",
+    "4.2 Synthetic Verification, with Figures 1 and 2",
+    "Limitations"
+  ],
+  "pages_read_list": [1, 2, 3, 4, 5, 10],
+  "pages_total": 39,
+  "pages_read": 6,
+  "pages_skimmed": 33,
+  "skim_method": "keyword search of the extracted text of pages 6 to 9 and 11 to 39; nothing is claimed from these pages",
+  "figures_total": 44,
+  "tables_total": 10,
+  "figures_inspected": [
+    "Figure 1 (page 5, rendered as an image at 110 dpi)",
+    "Figure 2 (page 5, rendered as an image at 110 dpi)"
+  ],
+  "code": {
+    "repo": "https://github.com/xiangchensong/sae-feature-consistency",
+    "commit": "32da471c92ee628d28feac2a3e30973ada8b994f",
+    "license": "Apache-2.0",
+    "files_read": [
+      {"path": "README.md", "lines": 58},
+      {"path": "LICENSE", "lines": 25},
+      {"path": "pyproject.toml", "lines": 26},
+      {"path": "synthetic/README.md", "lines": 4},
+      {"path": "synthetic/generate_data.py", "lines": 52},
+      {"path": "synthetic/group_topksae.ipynb", "lines": 162},
+      {"path": "synthetic/group_sae.ipynb", "lines": 15},
+      {"path": "synthetic/utils.py", "lines": 29},
+      {"path": "synthetic/models.py", "lines": 19}
+    ]
+  },
+  "excluded": [
+    {"path": "examples/", "reason": "LLM-activation experiments on Pythia-160M and Gemma-2-2B are outside the reproduced result"},
+    {"path": "paper Sections 4.3 (after page 5), 5, 6 and Appendices A to H", "reason": "express depth: skimmed by keyword search only"}
+  ],
+  "open_questions": [
+    "Section 4.2 gives m = 8, d_gt = 16, k = 3, n = 50,000, but both released notebooks use activation_dim 16, dict_size 32, k 3, N 50,000. Which setting produced Figures 1 and 2?",
+    "The paper samples nonzero code values as independent Gaussians; generate_data.py takes their absolute value, so codes are nonnegative. Does the paper text or the code describe the run behind the figures?",
+    "Figure 1 reports final TopK GT-MCC 0.97, while the Figure 2 caption says TopK consistency rises until saturation (1.0). Which eval step and which averaging give 0.97?",
+    "The TopK notebook adds l1_coeff times the L1 norm of the codes to the TopK loss. The paper text does not mention an L1 term for TopK in the sections read.",
+    "The group_sae.ipynb training loop and the AutoEncoder and TopKAutoEncoder classes in models.py were seen only as a config cell and search hits; read them in full before any run.",
+    "Does the TopK over Standard GT-MCC gap still show at 10,000 points instead of 50,000? Unrun."
+  ]
+}

@@ -1,0 +1,17 @@
+# Structural tokens, not measurements. Tokens are written the way prt claims_scan extracts them (commas removed).
+# Data seed identifiers of the 6 draws (1001 and 1006 are already in claim C2).
+1002
+1003
+1004
+1005
+# Chart tick labels: GT-MCC axis and training-step axis.
+0.50
+0.60
+0.70
+10000
+20000
+# Publication year in the paper's venue line and the footer.
+2026
+# License versions: CC BY 4.0 (arXiv) and Apache License 2.0 (code).
+4.0
+2.0

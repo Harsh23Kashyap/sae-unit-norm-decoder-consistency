@@ -1,0 +1,18 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["decoder-norm-bench"],
+  "steps": [
+    {"name": "choose data seed 1006", "actions": [{"click": "label[for=draw-1006]"}], "expect": [{"text": ["#caption", "Data seed 1006: final GT-MCC changed by -0.041"]}]},
+    {"name": "play then pause training", "actions": [{"click": "#play"}, {"wait": 300}, {"click": "#play"}], "expect": [{"text": ["#playstate", "Paused"]}]},
+    {"name": "keyboard moves to the next draw", "actions": [{"focus": "#draw-1006"}, {"press": "ArrowLeft"}], "expect": [{"text": ["#caption", "Data seed 1005"]}]},
+    {"name": "open the methods disclosure", "actions": [{"click": "#methods summary"}], "expect": [{"visible": "#methods p"}]},
+    {"name": "header link opens sources", "actions": [{"click": "a[data-open=sources]"}], "expect": [{"visible": "#sources li"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "Paused"]}]},
+  "colorSchemes": ["dark"],
+  "export": {"before": [{"click": "label[for=draw-1004]"}], "trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "minTabStops": 6
+}

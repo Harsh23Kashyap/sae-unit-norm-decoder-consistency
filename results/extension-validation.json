@@ -1,0 +1,252 @@
+{
+ "validator": "validate/validate_extension.py",
+ "label": "separately implemented local validation",
+ "command": "environment/.venv/bin/python validate/validate_extension.py",
+ "inputs": {
+  "results/extension/run-1/1001-standard.json": "468c14e9f0eaf45062ebb4956fac0ac76c0b0f51de4eb6497f59e5df91d32a92",
+  "results/extension/run-1/1001-standard.receipt.json.gz": "bd3a231349db114267707a5e034d8a248076a7ef6f9fdb83cb69e9ffb6e5a53d",
+  "results/extension/run-1/1001-standard_unit_norm.json": "b3af17321323aacd20ca937b573f598187a5e2196f2dc4fc5c37485ca0404fcf",
+  "results/extension/run-1/1001-standard_unit_norm.receipt.json.gz": "5f797724a759e15faa637b2aa65886ccac6ce86393f45aab3b8ac449bf80e5ee",
+  "results/extension/run-1/1002-standard.json": "5ed8ccbe925740d71839df4171271d4d57e51755702fbb9748982844dd4f3b0b",
+  "results/extension/run-1/1002-standard.receipt.json.gz": "71df38b3d2fd3fe72ff65694f2f3b1279dd3b3953f46bcad874b4ba54f8cb0da",
+  "results/extension/run-1/1002-standard_unit_norm.json": "a61ab5e80df9548c1ed800f87dde4e73b0743b0d5e5cd16fc93565c1bea8621d",
+  "results/extension/run-1/1002-standard_unit_norm.receipt.json.gz": "80c30b1ede82fe7a547a4b696cbd03fd76157c48ff99825957bbc77bdf220b73",
+  "results/extension/run-1/1003-standard.json": "b48bd18f18ccb1dda725a31b9e474fc24dc08a9de7a91eb06337a5e6b981eb82",
+  "results/extension/run-1/1003-standard.receipt.json.gz": "e9fd9f61ce7728608825544dc8e68b611fd3b0275c3c3154d63566d63f0b3661",
+  "results/extension/run-1/1003-standard_unit_norm.json": "a796be075cd6a7b92c9cf2612713f01cceab1c89e77401dd8e4171a2d63215ad",
+  "results/extension/run-1/1003-standard_unit_norm.receipt.json.gz": "08b8ba3987290d491ed2faa1558ae40d90b6eac0a08a1e9ed9c0dc4170189df3",
+  "results/extension/run-1/1004-standard.json": "dd2a9946def71c744308cccc50616231866da3b74e9d1e168337556ccffe8382",
+  "results/extension/run-1/1004-standard.receipt.json.gz": "63340613f4cfccf70b7e573ad4b6df9539a25960c85dbe34bdf1dd94002525f2",
+  "results/extension/run-1/1004-standard_unit_norm.json": "9091ba218663907548c256fb15056eaccb6b7157817d96cd541de333d74e1ac4",
+  "results/extension/run-1/1004-standard_unit_norm.receipt.json.gz": "b7eebf189265e7255edebc9cd02d539450c49c4e9227980ee0dd786dece68790",
+  "results/extension/run-1/1005-standard.json": "640b2ffa0309900cb04c618d206222aa1a6475b7c4a0f74cadbb6b1615c91b39",
+  "results/extension/run-1/1005-standard.receipt.json.gz": "7988ee6abb76cb73f5d3f1515279a00fe2dcf243a427cda32346fad277c05033",
+  "results/extension/run-1/1005-standard_unit_norm.json": "3db7f90296df7559e2b4c52e26b618cb89910b865a8f94ea185ea6669dd4323d",
+  "results/extension/run-1/1005-standard_unit_norm.receipt.json.gz": "f2e455df08e01590edafa6199790ec36be9519ad4901d5aebae200d86d36e513",
+  "results/extension/run-1/1006-standard.json": "206a3ed54cf6c8d68a25ee6aecafe9481d6b3d7ec53ecfb5641c4f658205f5e7",
+  "results/extension/run-1/1006-standard.receipt.json.gz": "f8807f7be21aa8ce02df594541c941cc11fac1feede6c7461ba117a2deffb92b",
+  "results/extension/run-1/1006-standard_unit_norm.json": "6c59eebd56c07194acfb12998585ec49ec87d23e712fdd7632f4ecbf0c7261e0",
+  "results/extension/run-1/1006-standard_unit_norm.receipt.json.gz": "0ac12722a57268f9763abbd7d81aa86df7c5a5c7720be89de05aad8a369883b0",
+  "results/extension/run-1/summary.json": "fcc60bab3be496af6f730b77fd0ff65d06862fa867fda28746d024f7f70fa7b2",
+  "results/extension/run-1.runner-record.json": "63f27dcbb5cde62a448d73b8087908634dcc72913d8e0edca403de283ebd081d",
+  "results/extension-run.json": "a78fef40de533ea50de17ae45453c2f594a0e6e9684428802d082bfaeb303ffb",
+  "results/freeze.json": "8cc89f9a6efde619106b07ef7d966c2473613541193fdb76f11b239b7411a972",
+  "PROTOCOL.md": "5124039e83bdcddc78a262e5eb2d48fc956446d4c5e002681189150317468fff"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "sealed files unchanged since the seal (sha256 against results/freeze.json)",
+   "ok": true,
+   "detail": "8 of 8 match"
+  },
+  {
+   "name": "membership: 12 cells, cohort 1001 to 1006, both arms per draw",
+   "ok": true,
+   "detail": "12 cells, data seeds [1001, 1002, 1003, 1004, 1005, 1006], summary cohort [1001, 1002, 1003, 1004, 1005, 1006]"
+  },
+  {
+   "name": "split: no development seed among cohort draws",
+   "ok": true,
+   "detail": "development seeds [42]"
+  },
+  {
+   "name": "identity: each cell's data_seed, arm and setting match its file name and PROTOCOL.md",
+   "ok": true,
+   "detail": "12 of 12"
+  },
+  {
+   "name": "counts: 301 evaluations (steps 0 to 30,000 by 100), 5 seeds, 5 dictionaries of 16 by 8 per cell",
+   "ok": true,
+   "detail": "12 of 12"
+  },
+  {
+   "name": "final gt_mcc recomputed from final dictionaries matches the logged value per seed (tol 1e-05)",
+   "ok": true,
+   "detail": "max abs difference 1.11e-16 over 60 seeds"
+  },
+  {
+   "name": "final gt_mcc_abs recomputed from final dictionaries matches the logged value per seed (tol 1e-05)",
+   "ok": true,
+   "detail": "max abs difference 2.22e-16 over 60 seeds"
+  },
+  {
+   "name": "final pw_mcc recomputed from final dictionaries matches the logged value per seed (tol 1e-05)",
+   "ok": true,
+   "detail": "max abs difference 0 over 60 seeds"
+  },
+  {
+   "name": "final dec_norm_mean recomputed from final dictionaries matches the logged value per seed (tol 1e-05)",
+   "ok": true,
+   "detail": "max abs difference 4.76e-07 over 60 seeds"
+  },
+  {
+   "name": "label: treated cells have unit-norm decoder rows and control cells do not",
+   "ok": true,
+   "detail": "12 of 12"
+  },
+  {
+   "name": "summary cell fields (10 per cell) recomputed from history (tol 1e-09)",
+   "ok": true,
+   "detail": "120 of 120 fields"
+  },
+  {
+   "name": "decision recomputed (D_d, mean, 95% t interval, sign counts, verdict, mechanism) matches summary.json",
+   "ok": true,
+   "detail": "mean D -0.0091, ci95 [-0.0277, 0.0094], 1 positive and 5 negative of 6, verdict tie"
+  },
+  {
+   "name": "primary endpoint recomputed from final dictionaries and regenerated true dictionaries matches summary.json",
+   "ok": true,
+   "detail": "mean D -0.009140 against -0.009140"
+  },
+  {
+   "name": "results/extension-run.json primary result matches the recomputed decision",
+   "ok": true,
+   "detail": "verdict tie, target_met False"
+  },
+  {
+   "name": "receipts: 12, each exit 0, not timed out, empty stderr, command names its own cell",
+   "ok": true,
+   "detail": "12 of 12"
+  },
+  {
+   "name": "runner record: exit 0, no failed cells, every listed output exists",
+   "ok": true,
+   "detail": "38 of 38 outputs exist"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: swap final GT-MCC of two cells in summary.json",
+   "rejected": true,
+   "failed_checks": [
+    "summary cell fields (10 per cell) recomputed from history (tol 1e-09)"
+   ]
+  },
+  {
+   "name": "reorder: swap two draws in the decision's difference list",
+   "rejected": true,
+   "failed_checks": [
+    "decision recomputed (D_d, mean, 95% t interval, sign counts, verdict, mechanism) matches summary.json",
+    "primary endpoint recomputed from final dictionaries and regenerated true dictionaries matches summary.json"
+   ]
+  },
+  {
+   "name": "reorder: swap the final dictionaries of two draws",
+   "rejected": true,
+   "failed_checks": [
+    "final gt_mcc recomputed from final dictionaries matches the logged value per seed (tol 1e-05)",
+    "final gt_mcc_abs recomputed from final dictionaries matches the logged value per seed (tol 1e-05)",
+    "final pw_mcc recomputed from final dictionaries matches the logged value per seed (tol 1e-05)",
+    "final dec_norm_mean recomputed from final dictionaries matches the logged value per seed (tol 1e-05)",
+    "primary endpoint recomputed from final dictionaries and regenerated true dictionaries matches summary.json"
+   ]
+  },
+  {
+   "name": "score change: +0.01 on one cell's summary final GT-MCC",
+   "rejected": true,
+   "failed_checks": [
+    "summary cell fields (10 per cell) recomputed from history (tol 1e-09)"
+   ]
+  },
+  {
+   "name": "score change: +0.001 on one seed's logged final GT-MCC",
+   "rejected": true,
+   "failed_checks": [
+    "final gt_mcc recomputed from final dictionaries matches the logged value per seed (tol 1e-05)",
+    "summary cell fields (10 per cell) recomputed from history (tol 1e-09)",
+    "decision recomputed (D_d, mean, 95% t interval, sign counts, verdict, mechanism) matches summary.json",
+    "results/extension-run.json primary result matches the recomputed decision"
+   ]
+  },
+  {
+   "name": "score change: negate one learned dictionary row",
+   "rejected": true,
+   "failed_checks": [
+    "final gt_mcc recomputed from final dictionaries matches the logged value per seed (tol 1e-05)",
+    "final pw_mcc recomputed from final dictionaries matches the logged value per seed (tol 1e-05)",
+    "primary endpoint recomputed from final dictionaries and regenerated true dictionaries matches summary.json"
+   ]
+  },
+  {
+   "name": "membership change: drop data draw 1006",
+   "rejected": true,
+   "failed_checks": [
+    "membership: 12 cells, cohort 1001 to 1006, both arms per draw"
+   ]
+  },
+  {
+   "name": "membership change: relabel draw 1006 as development seed 42",
+   "rejected": true,
+   "failed_checks": [
+    "membership: 12 cells, cohort 1001 to 1006, both arms per draw",
+    "split: no development seed among cohort draws",
+    "identity: each cell's data_seed, arm and setting match its file name and PROTOCOL.md"
+   ]
+  },
+  {
+   "name": "label flip: swap the arm labels of draw 1003",
+   "rejected": true,
+   "failed_checks": [
+    "label: treated cells have unit-norm decoder rows and control cells do not",
+    "summary cell fields (10 per cell) recomputed from history (tol 1e-09)",
+    "decision recomputed (D_d, mean, 95% t interval, sign counts, verdict, mechanism) matches summary.json",
+    "primary endpoint recomputed from final dictionaries and regenerated true dictionaries matches summary.json",
+    "results/extension-run.json primary result matches the recomputed decision"
+   ]
+  },
+  {
+   "name": "label flip: verdict tie changed to inconclusive",
+   "rejected": true,
+   "failed_checks": [
+    "decision recomputed (D_d, mean, 95% t interval, sign counts, verdict, mechanism) matches summary.json"
+   ]
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": -0.009139995301424545,
+  "primary_endpoint_from_dictionaries": -0.009139995301424545,
+  "ci95": [
+   -0.02766059549871492,
+   0.009380604895865828
+  ],
+  "positive_draws": 1,
+  "negative_draws": 5,
+  "verdict": "tie",
+  "differences": [
+   0.012127745507243937,
+   -0.007903404437787365,
+   -0.0005511302400587059,
+   -0.005567694770944653,
+   -0.01204946083989833,
+   -0.040896027027102155
+  ],
+  "mechanism": {
+   "control_norm_final_minus_peak": 3.8873890181382507,
+   "decline_control_minus_treated": 0.001206967716357088,
+   "consistent": false
+  },
+  "final_gt_mcc": {
+   "1001-standard": 0.6530146189342442,
+   "1001-standard_unit_norm": 0.6651423644414881,
+   "1002-standard": 0.6580425702883418,
+   "1002-standard_unit_norm": 0.6501391658505544,
+   "1003-standard": 0.6320519292717413,
+   "1003-standard_unit_norm": 0.6315007990316825,
+   "1004-standard": 0.6572101986302525,
+   "1004-standard_unit_norm": 0.6516425038593079,
+   "1005-standard": 0.6526619851621067,
+   "1005-standard_unit_norm": 0.6406125243222084,
+   "1006-standard": 0.6953309461198689,
+   "1006-standard_unit_norm": 0.6544349190927667
+  },
+  "max_abs_metric_difference": {
+   "gt_mcc": 1.1102230246251565e-16,
+   "gt_mcc_abs": 2.220446049250313e-16,
+   "pw_mcc": 0.0,
+   "dec_norm_mean": 4.756482194778755e-07
+  }
+ },
+ "scope": "Recomputes the analysis from saved outputs; does not retrain models."
+}

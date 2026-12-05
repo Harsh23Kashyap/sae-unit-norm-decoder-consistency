@@ -1,0 +1,9 @@
+{
+ "slug": "study-083",
+ "institution": "Carnegie Mellon University",
+ "area": "sparse autoencoders and feature consistency in interpretability",
+ "accent": "#ff5338",
+ "type_pairing": "Optima headings and labels / Charter text / SF Mono seeds, steps and figures (system stacks)",
+ "archetype": "split first screen with the question and both results beside a case bench panel (draw picker, one trace chart, export), then one column of labelled disclosures",
+ "signature": "peak-to-final drop brackets: both arms' GT-MCC traces over training, each with a bracket from its peak down to its final value, so equal declines read as equal heights"
+}

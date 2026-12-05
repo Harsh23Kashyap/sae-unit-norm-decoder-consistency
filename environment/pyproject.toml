@@ -1,0 +1,14 @@
+[project]
+name = "sae-consistency-env"
+version = "0.1.0"
+description = "Pinned environment for the synthetic SAE consistency baseline and extension"
+requires-python = "==3.11.*"
+dependencies = [
+    "numpy==2.2.6",
+    "scipy==1.15.3",
+    "torch==2.6.0",
+    "pytest==8.4.2",
+]
+
+[tool.uv]
+package = false
